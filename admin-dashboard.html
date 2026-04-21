@@ -1,20 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Admin Dashboard</title>
-    <style>
-        body { font-family: sans-serif; padding: 2rem; background: #f1f5f9; color: #1e293b; }
-        .card { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); max-width: 600px; margin: 0 auto; }
-        a { display: inline-block; margin-top: 1rem; color: #2563eb; text-decoration: none; font-weight: bold; }
-    </style>
-</head>
-<body>
-    <div class="card">
-        <h1>⚙️ Welcome, Admin!</h1>
-        <p>This is your official WAMS Admin/Employee Dashboard.</p>
-        <p>From here, you can verify new dealers, track inventory, manage production, and handle billing.</p>
-        <a href="/">← Logout</a>
+<div class="card">
+    <h2>🏢 Company Control Center</h2>
+    
+    <h3>📥 Dealer Requests</h3>
+    <div class="action-item" style="background: #f8fafc; padding: 1rem; margin-bottom: 1rem; border-left: 4px solid #f59e0b;">
+        <p>Dealer A requested 50 units of "Part Alpha"</p>
+        <button>Accept & Send Bill</button>
+        <button style="background: #ef4444; color: white;">Reject</button>
     </div>
-</body>
-</html>
+
+    <hr>
+
+    <h3>🛠️ Spare Parts Procurement</h3>
+    <p>Need parts to fulfill dealer orders?</p>
+    <select>
+        <option>Select Supplier...</option>
+        <option>Global Steel Inc.</option>
+        <option>TechParts Co.</option>
+    </select>
+    <button>Request Quotation</button>
+</div>

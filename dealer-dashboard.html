@@ -1,20 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Dealer Dashboard</title>
-    <style>
-        body { font-family: sans-serif; padding: 2rem; background: #f1f5f9; color: #1e293b; }
-        .card { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); max-width: 600px; margin: 0 auto; }
-        a { display: inline-block; margin-top: 1rem; color: #2563eb; text-decoration: none; font-weight: bold; }
-    </style>
-</head>
-<body>
-    <div class="card">
-        <h1>🛠️ Welcome, Dealer!</h1>
-        <p>This is your official WAMS Dealer Dashboard.</p>
-        <p>From here, you will be able to place product orders, set delivery deadlines, and manage your payments/EMIs.</p>
-        <a href="/">← Logout</a>
+<div class="card">
+    <h2>📦 Place New Order</h2>
+    <form id="orderForm">
+        <label>Product Name:</label>
+        <input type="text" placeholder="e.g. Model X Generator" required>
+        <label>Quantity:</label>
+        <input type="number" min="1" value="1">
+        <button type="submit" style="background: #2563eb; color: white; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer;">Request Product</button>
+    </form>
+
+    <hr style="margin: 2rem 0;">
+
+    <h3>💳 Outstanding Bills</h3>
+    <div style="border: 1px solid #e2e8f0; padding: 1rem; border-radius: 4px;">
+        <p>Order #1029 - <strong>$4,500.00</strong></p>
+        <button style="background: #10b981; color: white; border: none; padding: 0.4rem 0.8rem; border-radius: 4px;">Pay Now</button>
     </div>
-</body>
-</html>
+</div>
